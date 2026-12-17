@@ -41,6 +41,3 @@ analise_completa.txt
 * Nmap
 
 
-
-
-
